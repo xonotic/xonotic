@@ -34,6 +34,7 @@ Build tools are documented on the [Repository_Access wiki page](https://gitlab.c
 
 - Branches should be named `myname/mychange`. For instance, if your name is Alex and the change you are committing is a menu fix, use something like `alex/menufix`.
 - Ask the branch owner before pushing to someone else's branch.
+- Merge requests must be focused and limited in scope. Changes may be bundled when directly related or for technical/practical reasons, but don't create a "misc" MR.
 
 ### For Maintainers
 
